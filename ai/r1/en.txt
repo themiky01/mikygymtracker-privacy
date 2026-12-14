@@ -1,0 +1,3 @@
+# GymTracker: corrections to the rules (revision 1)
+
+No corrections: follow the rules in the message as they are.

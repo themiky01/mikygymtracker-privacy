@@ -1,7 +1,0 @@
-# GymTracker: aggiornamenti alle regole di importazione (formato 1)
-
-Una sola correzione alle regole del messaggio:
-
-- Il nome di ogni scheda (`name`) deve finire con « (importata)». Esempio: «Lunedì (importata)».
-
-Tutte le altre regole del messaggio restano valide.
