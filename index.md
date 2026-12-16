@@ -6,7 +6,7 @@ title: GymTracker - Privacy
 
 # Informativa sulla privacy di GymTracker
 
-In vigore dal 16 novembre 2026. Sviluppatore: Miky01. Contatto:
+In vigore dal 16 dicembre 2026. Sviluppatore: Miky01. Contatto:
 gymtracker.apps@gmail.com.
 
 ## In breve
@@ -43,7 +43,7 @@ disinstalli l'app, il sistema li cancella.
 
 ## Con chi sono condivisi
 
-Con nessuno, tranne nei tre casi seguenti, che dipendono da una tua scelta.
+Con nessuno, tranne nei quattro casi seguenti, che dipendono da una tua scelta.
 
 ### 1. Telefono e orologio
 
@@ -64,8 +64,11 @@ con i permessi che Android ti mostra:
   (orario di inizio e fine e nome della scheda), il battito e le calorie totali misurate
   dall'orologio. Serie, pesi e ripetizioni non vengono scritti.
 
-I permessi si chiedono solo quando premi il pulsante relativo, mai all'avvio, e si revocano in
-qualsiasi momento dalle impostazioni di Health Connect. Quello che scrivi in Health Connect può
+I permessi si chiedono una volta sola al primo avvio, con una breve spiegazione prima della schermata
+di Health Connect, e puoi rifiutarli: l'app funziona uguale. Dopo si chiedono solo quando premi il
+pulsante relativo. Concedere i permessi non accende l'esportazione: gli allenamenti si scrivono solo
+se la attivi dalle Impostazioni. I permessi si revocano in qualsiasi momento dalle impostazioni di
+Health Connect. Quello che scrivi in Health Connect può
 essere letto dalle altre app a cui concedi il permesso: dipende da loro e da te, non da GymTracker.
 
 ### 3. Backup
@@ -75,6 +78,31 @@ cartella di un servizio come Google Drive, se il telefono la espone). Contiene a
 dati del corpo e foto. **Non è cifrato**: chi può aprire quella cartella può leggerlo. Se la scegli
 dentro un servizio online, quel servizio lo tratta secondo le proprie regole. Non scegliendo
 nessuna cartella, nessun backup viene creato.
+
+### 4. Quello che decidi di inviare tu
+
+L'app non ha accesso a Internet. Alcune funzioni preparano un testo o un file e lo passano
+all'app che scegli tu, **solo quando premi il pulsante** e ogni volta da capo:
+
+- **Condividi scheda**: il file della scheda, con i pesi solo se lo chiedi;
+- **Importa, crea, correggi o modifica una scheda con un'AI** (per esempio ChatGPT o Gemini): le
+  istruzioni e i nomi dei tuoi esercizi; per correggere una risposta anche il testo che avevi
+  incollato e gli errori trovati dall'app; per modificare una scheda anche quella scheda con i suoi
+  pesi e le sue note e la richiesta che scrivi; per crearne una quello che scrivi nella
+  richiesta, se scrivi qualcosa, i nomi dei tuoi esercizi e, solo se sono
+  accesi in quel momento, il riassunto dei tuoi allenamenti e i tuoi dati (sesso, età, altezza e
+  peso attuale; mai la data di nascita);
+- **Analisi dei progressi con un'AI**: un riassunto degli allenamenti delle ultime settimane
+  (frequenza, volume, serie per gruppo muscolare, andamento e record degli esercizi); solo se li
+  attivi quella volta, l'andamento del peso corporeo e il tipo del tuo obiettivo; e, se la scegli, una
+  tua scheda con i pesi e le note, da far rivedere. Mai foto, misure o battito;
+- **Segnala allo sviluppatore**: un'email, che invii tu dalla tua app di posta, con l'elenco delle
+  cose che l'app non ha saputo importare, la versione e la lingua. Mai la scheda.
+
+I dati facoltativi partono solo se in quella schermata il loro interruttore è acceso. Dall'invio il testo è trattato
+dall'app o dal servizio che hai scelto, secondo le sue regole: GymTracker non lo vede e non lo
+riceve. Le istruzioni per l'AI contengono il link a una pagina pubblica del sito di GymTracker con
+gli eventuali aggiornamenti delle regole: la apre l'AI, non l'app, e non riceve nessun tuo dato.
 
 ## Permessi che l'app chiede
 
@@ -115,7 +143,7 @@ versione che lo cambia, con una nuova data di entrata in vigore.
 
 # GymTracker privacy policy
 
-Effective 16 November 2026. Developer: Miky01. Contact:
+Effective 16 December 2026. Developer: Miky01. Contact:
 gymtracker.apps@gmail.com.
 
 ## In short
@@ -152,7 +180,7 @@ the system deletes them.
 
 ## Who it is shared with
 
-Nobody, except in the three cases below, each of which depends on your choice.
+Nobody, except in the four cases below, each of which depends on your choice.
 
 ### 1. Phone and watch
 
@@ -173,8 +201,11 @@ permissions Android shows you:
   (start and end time and the plan name), heart rate and total calories measured by the watch.
   Sets, weights and repetitions are not written.
 
-Permissions are requested only when you press the relevant button, never at launch, and you can
-revoke them at any time in Health Connect settings. What you write to Health Connect can be read
+Permissions are requested once, at first launch, with a short explanation before the Health Connect
+screen, and you can decline them: the app works the same. After that they are requested only when you
+press the relevant button. Granting the permissions does not turn the export on: workouts are written
+only if you turn it on in Settings. You can revoke the permissions at any time in Health Connect
+settings. What you write to Health Connect can be read
 by other apps you grant permission to: that depends on them and on you, not on GymTracker.
 
 ### 3. Backup
@@ -184,6 +215,31 @@ a service such as Google Drive, if your phone exposes it). It contains workouts,
 and photos. **It is not encrypted**: anyone who can open that folder can read it. If you choose a
 folder inside an online service, that service handles it under its own rules. If you choose no
 folder, no backup is made.
+
+### 4. What you decide to send
+
+The app has no Internet access. Some features prepare a text or a file and hand it to the app you
+choose, **only when you press the button**, and every time anew:
+
+- **Share plan**: the plan file, with weights only if you ask for them;
+- **Import, create, fix or edit a plan with an AI** (for example ChatGPT or Gemini): the
+  instructions and the names of your exercises; to fix an answer, also the text you had pasted and
+  the errors the app found; to edit a plan, also that plan with its weights and notes and the
+  request you write; to create one, what you write in the request, if anything, the names of
+  your exercises and, only if they are switched on at that moment, the
+  summary of your workouts and your details (sex, age, height and current weight; never your date
+  of birth);
+- **Progress analysis with an AI**: a summary of your workouts over the last weeks (frequency,
+  volume, sets per muscle group, trend and records of your exercises); only if you turn them on
+  that time, your body-weight trend and the type of your goal; and, if you pick one, one of your plans with
+  its weights and notes, to be reviewed. Never photos, measurements or heart rate;
+- **Report to the developer**: an email, which you send from your own mail app, listing the things
+  the app could not import, plus the app version and language. Never the plan.
+
+Optional data is sent only if its switch is on in that screen. Once sent, the text is handled by the
+app or service you chose, under its own rules: GymTracker does not see or receive it. The
+instructions for the AI contain a link to a public page on the GymTracker site with any updates to
+the rules: the AI opens it, not the app, and it receives none of your data.
 
 ## Permissions the app requests
 
